@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrameArt | Premium Custom Photo Frames & Wall Art</title>
+    <meta name="description" content="FrameArt creates high-end luxury custom photo frames and wall art. We frame your beautiful memories.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Tailwind CSS (CDN for standalone HTML) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'off-white': '#FAF9F6',
+                        'creamy-beige': '#F5F5DC',
+                        'matte-gold': '#D4AF37',
+                        'deep-black': '#1A1A1A',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-off-white text-deep-black font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-6">
+        <div class="max-w-5xl mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold tracking-wider text-deep-black">FrameArt</a>
+            
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#home" class="text-sm uppercase tracking-widest text-deep-black hover:text-matte-gold transition-colors duration-300 nav-link">Home</a>
+                <a href="#about" class="text-sm uppercase tracking-widest text-deep-black hover:text-matte-gold transition-colors duration-300 nav-link">About</a>
+                <a href="#services" class="text-sm uppercase tracking-widest text-deep-black hover:text-matte-gold transition-colors duration-300 nav-link">Services</a>
+                <a href="#products" class="text-sm uppercase tracking-widest text-deep-black hover:text-matte-gold transition-colors duration-300 nav-link">Products</a>
+                <a href="#reviews" class="text-sm uppercase tracking-widest text-deep-black hover:text-matte-gold transition-colors duration-300 nav-link">Reviews</a>
+                <a href="https://wa.me/919037946820" target="_blank" class="px-6 py-2 border border-matte-gold text-matte-gold hover:bg-matte-gold hover:text-off-white transition-all duration-300 rounded-sm text-sm uppercase tracking-widest">Custom Order</a>
+            </nav>
+            
+            <button class="md:hidden flex flex-col space-y-1.5 p-2">
+                <span class="w-6 h-[1px] bg-deep-black block"></span>
+                <span class="w-6 h-[1px] bg-deep-black block"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden bg-off-white">
+        <!-- Background Image with Fade-in -->
+        <div class="absolute inset-0 z-0 animate-bg-fade-in">
+            <div class="absolute inset-0 bg-[url('hero-bg.png')] bg-cover bg-[center_right_20%] md:bg-right no-repeat w-full h-full"></div>
+            <!-- Subtle gradient to ensure text readability -->
+            <div class="absolute inset-0 bg-gradient-to-r from-off-white/90 via-off-white/60 to-transparent"></div>
+        </div>
+
+        <div class="max-w-5xl mx-auto px-6 relative z-10 w-full">
+            <div class="w-full md:w-[60%] text-center md:text-left pt-20 md:pt-0 animate-on-scroll fade-up">
+                <p class="text-matte-gold text-sm md:text-base uppercase tracking-[0.3em] mb-4 drop-shadow-sm">Premium Wall Art & Decor</p>
+                <h1 class="text-5xl md:text-7xl font-serif text-deep-black leading-tight mb-6 drop-shadow-sm">
+                    We Frame Your <br />
+                    <span class="italic text-matte-gold">Memories</span>
+                </h1>
+                <p class="text-deep-black/90 text-lg md:text-xl max-w-md mx-auto md:mx-0 mb-10 font-light drop-shadow-sm">
+                    Elevate your space with our luxury custom photo frames, crafted with precision and elegance.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#products" class="px-8 py-3 bg-deep-black text-off-white uppercase tracking-widest text-sm hover:bg-matte-gold transition-colors duration-300 w-full sm:w-auto text-center inline-block">Explore Frames</a>
+                    <a href="#services" class="px-8 py-3 border border-deep-black text-deep-black uppercase tracking-widest text-sm hover:bg-deep-black hover:text-off-white transition-colors duration-300 w-full sm:w-auto text-center inline-block shadow-sm shadow-deep-black/10">View Collections</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-off-white border-b border-creamy-beige">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+                <div class="text-center p-6 rounded-lg bg-off-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-creamy-beige/50 transform hover:-translate-y-2 transition-transform duration-300 animate-on-scroll fade-up">
+                    <h3 class="text-4xl md:text-5xl font-serif text-deep-black mb-2">5K+</h3>
+                    <p class="text-sm uppercase tracking-widest text-matte-gold">Works Completed</p>
+                </div>
+                <div class="text-center p-6 rounded-lg bg-off-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-creamy-beige/50 transform hover:-translate-y-2 transition-transform duration-300 animate-on-scroll fade-up delay-1">
+                    <h3 class="text-4xl md:text-5xl font-serif text-deep-black mb-2">99%</h3>
+                    <p class="text-sm uppercase tracking-widest text-matte-gold">Happy Clients</p>
+                </div>
+                <div class="text-center p-6 rounded-lg bg-off-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-creamy-beige/50 transform hover:-translate-y-2 transition-transform duration-300 animate-on-scroll fade-up delay-2">
+                    <h3 class="text-4xl md:text-5xl font-serif text-deep-black mb-2">10K+</h3>
+                    <p class="text-sm uppercase tracking-widest text-matte-gold">Custom Designs</p>
+                </div>
+                <div class="text-center p-6 rounded-lg bg-off-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-creamy-beige/50 transform hover:-translate-y-2 transition-transform duration-300 animate-on-scroll fade-up delay-3">
+                    <h3 class="text-4xl md:text-5xl font-serif text-deep-black mb-2">12+</h3>
+                    <p class="text-sm uppercase tracking-widest text-matte-gold">Years Exp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-off-white overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="w-full md:w-1/2 relative animate-on-scroll slide-right">
+                    <div class="relative h-[600px] bg-creamy-beige overflow-hidden">
+                        <div class="absolute inset-0 border border-matte-gold/30 m-4 z-10 pointer-events-none"></div>
+                        <video src="preservation-video.mp4" class="w-full h-full object-cover" autoplay muted loop playsinline></video>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-1/2 animate-on-scroll slide-left">
+                    <h2 class="text-4xl md:text-5xl font-serif text-deep-black mb-8">
+                        The Art of <br /><span class="italic text-matte-gold">Preservation</span>
+                    </h2>
+                    
+                    <p class="text-deep-black/70 text-lg font-light leading-relaxed mb-12">
+                        For over a decade, we have been turning cherished moments into timeless masterpieces. 
+                        Our artisans blend traditional woodworking techniques with modern aesthetics to create 
+                        frames that not only protect your memories but elevate them into luxury wall art.
+                    </p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-4 animate-on-scroll fade-up delay-1">
+                            <i data-lucide="award" class="w-6 h-6 text-matte-gold mt-1"></i>
+                            <div>
+                                <h4 class="text-deep-black font-semibold uppercase tracking-wider text-sm mb-1">Museum-Quality Materials</h4>
+                                <p class="text-deep-black/60 font-light text-sm">Archival mounts and UV-protective glass.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 animate-on-scroll fade-up delay-2">
+                            <i data-lucide="leaf" class="w-6 h-6 text-matte-gold mt-1"></i>
+                            <div>
+                                <h4 class="text-deep-black font-semibold uppercase tracking-wider text-sm mb-1">Sustainable Sourcing</h4>
+                                <p class="text-deep-black/60 font-light text-sm">Ethically harvested premium woods.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 animate-on-scroll fade-up delay-3">
+                            <i data-lucide="shield" class="w-6 h-6 text-matte-gold mt-1"></i>
+                            <div>
+                                <h4 class="text-deep-black font-semibold uppercase tracking-wider text-sm mb-1">Lifetime Guarantee</h4>
+                                <p class="text-deep-black/60 font-light text-sm">Crafted to last for generations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 bg-creamy-beige">
+        <div class="max-w-5xl mx-auto px-6 md:px-12">
+            <div class="text-center mb-20 animate-on-scroll fade-up">
+                <p class="text-matte-gold text-sm uppercase tracking-[0.3em] mb-4">What We Do</p>
+                <h2 class="text-4xl md:text-5xl font-serif text-deep-black">
+                    Our <span class="italic">Services</span>
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Cards -->
+                <div class="bg-off-white p-12 text-center group hover:bg-deep-black transition-colors duration-500 cursor-pointer border border-transparent hover:border-matte-gold/50 animate-on-scroll fade-up delay-1">
+                    <h3 class="text-xl font-serif text-deep-black group-hover:text-matte-gold mb-4 transition-colors duration-500">Custom Photo Frames</h3>
+                    <p class="text-deep-black/60 font-light group-hover:text-off-white/80 transition-colors duration-500 text-sm">Tailored to your exact specifications.</p>
+                    <div class="mt-8 w-12 h-[1px] bg-matte-gold mx-auto group-hover:w-24 transition-all duration-500"></div>
+                </div>
+                <div class="bg-off-white p-12 text-center group hover:bg-deep-black transition-colors duration-500 cursor-pointer border border-transparent hover:border-matte-gold/50 animate-on-scroll fade-up delay-2">
+                    <h3 class="text-xl font-serif text-deep-black group-hover:text-matte-gold mb-4 transition-colors duration-500">Wedding Frames</h3>
+                    <p class="text-deep-black/60 font-light group-hover:text-off-white/80 transition-colors duration-500 text-sm">Elegant preservation of your special day.</p>
+                    <div class="mt-8 w-12 h-[1px] bg-matte-gold mx-auto group-hover:w-24 transition-all duration-500"></div>
+                </div>
+                <div class="bg-off-white p-12 text-center group hover:bg-deep-black transition-colors duration-500 cursor-pointer border border-transparent hover:border-matte-gold/50 animate-on-scroll fade-up delay-3">
+                    <h3 class="text-xl font-serif text-deep-black group-hover:text-matte-gold mb-4 transition-colors duration-500">Wall Decor</h3>
+                    <p class="text-deep-black/60 font-light group-hover:text-off-white/80 transition-colors duration-500 text-sm">Curated gallery wall arrangements.</p>
+                    <div class="mt-8 w-12 h-[1px] bg-matte-gold mx-auto group-hover:w-24 transition-all duration-500"></div>
+                </div>
+                <div class="bg-off-white p-12 text-center group hover:bg-deep-black transition-colors duration-500 cursor-pointer border border-transparent hover:border-matte-gold/50 animate-on-scroll fade-up delay-1">
+                    <h3 class="text-xl font-serif text-deep-black group-hover:text-matte-gold mb-4 transition-colors duration-500">Gift Frames</h3>
+                    <p class="text-deep-black/60 font-light group-hover:text-off-white/80 transition-colors duration-500 text-sm">Beautifully packaged for loved ones.</p>
+                    <div class="mt-8 w-12 h-[1px] bg-matte-gold mx-auto group-hover:w-24 transition-all duration-500"></div>
+                </div>
+                <div class="bg-off-white p-12 text-center group hover:bg-deep-black transition-colors duration-500 cursor-pointer border border-transparent hover:border-matte-gold/50 animate-on-scroll fade-up delay-2">
+                    <h3 class="text-xl font-serif text-deep-black group-hover:text-matte-gold mb-4 transition-colors duration-500">LED Frames</h3>
+                    <p class="text-deep-black/60 font-light group-hover:text-off-white/80 transition-colors duration-500 text-sm">Modern backlit luxury frames.</p>
+                    <div class="mt-8 w-12 h-[1px] bg-matte-gold mx-auto group-hover:w-24 transition-all duration-500"></div>
+                </div>
+                <div class="bg-off-white p-12 text-center group hover:bg-deep-black transition-colors duration-500 cursor-pointer border border-transparent hover:border-matte-gold/50 animate-on-scroll fade-up delay-3">
+                    <h3 class="text-xl font-serif text-deep-black group-hover:text-matte-gold mb-4 transition-colors duration-500">Premium Printing</h3>
+                    <p class="text-deep-black/60 font-light group-hover:text-off-white/80 transition-colors duration-500 text-sm">Fine art giclée printing services.</p>
+                    <div class="mt-8 w-12 h-[1px] bg-matte-gold mx-auto group-hover:w-24 transition-all duration-500"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-32 bg-off-white">
+        <div class="max-w-5xl mx-auto px-6 md:px-12">
+            <div class="text-center md:text-left mb-20 animate-on-scroll fade-in">
+                <p class="text-matte-gold text-sm uppercase tracking-[0.3em] mb-4">Curated Collection</p>
+                <h2 class="text-4xl md:text-5xl font-serif text-deep-black">
+                    Featured <span class="italic">Pieces</span>
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
+                <!-- Product 1 -->
+                <div class="group cursor-pointer animate-on-scroll fade-up delay-1">
+                    <div class="relative h-[400px] bg-creamy-beige overflow-hidden mb-6">
+                        <div class="absolute top-4 left-4 z-10 text-[10px] uppercase tracking-widest bg-deep-black text-matte-gold px-3 py-1">Best Seller</div>
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                        <div class="absolute inset-0 bg-deep-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <div class="border border-off-white text-off-white px-6 py-2 uppercase tracking-widest text-xs backdrop-blur-sm">Quick View</div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center px-1">
+                        <h3 class="font-serif text-lg text-deep-black">The Minimalist</h3>
+                        <p class="text-matte-gold font-light">$120</p>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="group cursor-pointer animate-on-scroll fade-up delay-2">
+                    <div class="relative h-[400px] bg-creamy-beige overflow-hidden mb-6">
+                        <div class="absolute top-4 left-4 z-10 text-[10px] uppercase tracking-widest bg-deep-black text-matte-gold px-3 py-1">New</div>
+                        <img src="https://images.unsplash.com/photo-1544457070-4cd773b4d71e?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                        <div class="absolute inset-0 bg-deep-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <div class="border border-off-white text-off-white px-6 py-2 uppercase tracking-widest text-xs backdrop-blur-sm">Quick View</div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center px-1">
+                        <h3 class="font-serif text-lg text-deep-black">Vintage Gold</h3>
+                        <p class="text-matte-gold font-light">$180</p>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="group cursor-pointer animate-on-scroll fade-up delay-3">
+                    <div class="relative h-[400px] bg-creamy-beige overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1582201942988-13e60e4556ee?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                        <div class="absolute inset-0 bg-deep-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <div class="border border-off-white text-off-white px-6 py-2 uppercase tracking-widest text-xs backdrop-blur-sm">Quick View</div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center px-1">
+                        <h3 class="font-serif text-lg text-deep-black">Walnut Classic</h3>
+                        <p class="text-matte-gold font-light">$150</p>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="group cursor-pointer animate-on-scroll fade-up delay-4">
+                    <div class="relative h-[400px] bg-creamy-beige overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                        <div class="absolute inset-0 bg-deep-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <div class="border border-off-white text-off-white px-6 py-2 uppercase tracking-widest text-xs backdrop-blur-sm">Quick View</div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center px-1">
+                        <h3 class="font-serif text-lg text-deep-black">Modern Black</h3>
+                        <p class="text-matte-gold font-light">$110</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-20 flex justify-center animate-on-scroll fade-up delay-2">
+                <a href="products.html" class="btn-gradient px-12 py-4 text-off-white uppercase tracking-widest text-sm font-semibold hover:shadow-2xl hover:shadow-matte-gold/20 transform hover:-translate-y-1 transition-all duration-300 inline-block rounded-sm">
+                    View All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-32 bg-deep-black text-off-white overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-matte-gold/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 animate-on-scroll fade-up">
+                <p class="text-matte-gold text-sm uppercase tracking-[0.3em] mb-4">Testimonials</p>
+                <h2 class="text-3xl md:text-5xl font-serif">Client Stories</h2>
+            </div>
+            
+            <div class="max-w-4xl mx-auto flex items-center justify-center text-center relative h-[300px]">
+                <div id="review-container" class="absolute w-full transition-opacity duration-1000 opacity-100">
+                    <div class="flex justify-center space-x-2 mb-8">
+                        <i data-lucide="star" class="w-5 h-5 text-matte-gold fill-matte-gold"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-matte-gold fill-matte-gold"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-matte-gold fill-matte-gold"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-matte-gold fill-matte-gold"></i>
+                        <i data-lucide="star" class="w-5 h-5 text-matte-gold fill-matte-gold"></i>
+                    </div>
+                    <p id="review-text" class="text-2xl md:text-4xl font-serif italic font-light leading-relaxed mb-10 text-off-white/90">
+                        "Absolutely stunning craftsmanship. The frame elevated my wedding photo to a piece of art that commands the room."
+                    </p>
+                    <div class="uppercase tracking-widest text-sm">
+                        <span id="review-author" class="font-bold text-matte-gold">Eleanor V.</span>
+                        <span class="mx-3 text-off-white/30">|</span>
+                        <span id="review-role" class="text-off-white/60 font-light">Interior Designer</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center space-x-3 mt-8" id="review-dots">
+                <!-- Dots injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-32 bg-off-white relative overflow-hidden">
+        <div class="absolute inset-0 flex items-center justify-center opacity-40 pointer-events-none">
+            <div class="w-[600px] h-[600px] bg-matte-gold/20 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-4xl md:text-6xl font-serif text-deep-black mb-6 max-w-3xl mx-auto leading-tight animate-on-scroll fade-up">
+                Let’s Frame Your <br />
+                <span class="italic text-matte-gold">Beautiful Memories</span>
+            </h2>
+            
+            <p class="text-deep-black/60 text-lg font-light mb-12 max-w-lg mx-auto animate-on-scroll fade-up delay-1">
+                Begin your custom framing journey today. Connect with our artisans to discuss your vision.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6 animate-on-scroll fade-up delay-2">
+                <a href="https://wa.me/919037946820" target="_blank" class="px-10 py-4 bg-matte-gold text-deep-black uppercase tracking-widest text-sm font-semibold hover:bg-deep-black hover:text-matte-gold transition-colors duration-300 w-full sm:w-auto shadow-lg shadow-matte-gold/20 inline-block">
+                    Custom Order
+                </a>
+                <a href="https://wa.me/918921841432" target="_blank" class="px-10 py-4 border border-deep-black text-deep-black uppercase tracking-widest text-sm hover:bg-deep-black hover:text-off-white transition-colors duration-300 w-full sm:w-auto flex items-center justify-center">
+                    <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i> Contact on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-deep-black text-off-white pt-24 pb-12">
+        <div class="max-w-5xl mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <h2 class="text-3xl font-serif font-bold tracking-wider mb-6">FrameArt</h2>
+                    <p class="text-off-white/60 font-light max-w-sm mb-8 leading-relaxed">
+                        Crafting premium custom frames that turn your beautiful memories into timeless luxury wall art.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-off-white/60 hover:text-matte-gold transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-off-white/60 hover:text-matte-gold transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-off-white/60 hover:text-matte-gold transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm uppercase tracking-widest text-matte-gold mb-6">Quick Links</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#home" class="text-off-white/60 hover:text-off-white transition-colors text-sm font-light">Home</a></li>
+                        <li><a href="#about" class="text-off-white/60 hover:text-off-white transition-colors text-sm font-light">About</a></li>
+                        <li><a href="#services" class="text-off-white/60 hover:text-off-white transition-colors text-sm font-light">Services</a></li>
+                        <li><a href="#products" class="text-off-white/60 hover:text-off-white transition-colors text-sm font-light">Products</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm uppercase tracking-widest text-matte-gold mb-6">Contact Us</h3>
+                    <ul class="space-y-4 text-sm font-light text-off-white/60">
+                        <li><a href="mailto:brandora006@gmail.com" class="hover:text-matte-gold transition-colors">brandora006@gmail.com</a></li>
+                        <li>
+                            +91 9037946820<br />
+                            +91 8921841432
+                        </li>
+                        <li>Thrissur, Kerala</li>
+                        <li>680306</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-off-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-off-white/40 font-light">
+                <p>&copy; 2026 FrameArt. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-off-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-off-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

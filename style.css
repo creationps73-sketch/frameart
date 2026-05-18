@@ -1,0 +1,117 @@
+/* Global Styles */
+::selection {
+    background-color: #D4AF37;
+    color: #FAF9F6;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Animations */
+.animate-on-scroll {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Fade Up */
+.fade-up {
+    transform: translateY(40px);
+}
+.fade-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fade In */
+.fade-in {
+    transform: scale(0.95);
+}
+.fade-in.is-visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Slide Right */
+.slide-right {
+    transform: translateX(-50px);
+}
+.slide-right.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Slide Left */
+.slide-left {
+    transform: translateX(50px);
+}
+.slide-left.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Delays */
+.delay-1 { transition-delay: 100ms; }
+.delay-2 { transition-delay: 200ms; }
+.delay-3 { transition-delay: 300ms; }
+.delay-4 { transition-delay: 400ms; }
+
+/* Custom Floating Animation */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+.float-animation {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Particles Style */
+.particle {
+    position: absolute;
+    background-color: #D4AF37;
+    border-radius: 50%;
+    opacity: 0.5;
+}
+
+/* Nav Link Underline */
+.nav-link {
+    position: relative;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -4px;
+    left: 0;
+    background-color: #D4AF37;
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Background Fade In */
+@keyframes bgFadeIn {
+    0% { opacity: 0; transform: scale(1.05); }
+    100% { opacity: 1; transform: scale(1); }
+}
+.animate-bg-fade-in {
+    animation: bgFadeIn 2.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Animated Gradient Button */
+.btn-gradient {
+    background: linear-gradient(270deg, #1A1A1A, #D4AF37, #2A2A2A, #C5A028);
+    background-size: 300% 300%;
+    animation: gradientMove 5s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
